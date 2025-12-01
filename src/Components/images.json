@@ -1,0 +1,11 @@
+{
+    "bannerImage":[
+        {
+        "url":"/uploads/amenities_banner.jpg"
+        }
+
+    ],
+    "amenitiesImages":{
+        "infinityPool":"/uploads/thumbnail_infinity_pool_8c3af84997.jpg"
+    }
+}
